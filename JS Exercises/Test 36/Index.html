@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker & History</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        #colorBox {
+            width: 300px;
+            height: 200px;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin: 20px 0;
+            transition: background-color 0.3s;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 10px 5px 10px 0;
+            cursor: pointer;
+        }
+
+        li {
+            margin: 10px 0;
+            list-style-type: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Color Picker & History</h1>
+
+    <label for="colorPicker">Choose a Color:</label>
+    <input type="color" id="colorPicker">
+
+    <div id="colorBox"></div>
+
+    <p id="colorText">Selected Color: #000000</p>
+
+    <h3>Color History:</h3>
+
+    <ul id="history"></ul>
+
+    <button id="clearHistory">Clear History</button>
+    <button id="resetColor">Reset Color</button>
+
+    <script src="main.js"></script>
+</body>
+</html>
